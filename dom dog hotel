@@ -1,0 +1,156 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Dom Dog</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f7f7f7;
+        color: #333;
+    }
+
+    header {
+        background-color: #2e7d32;
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+    }
+
+    header p {
+        font-size: 1.2em;
+        margin-top: 10px;
+    }
+
+    nav {
+        background-color: #1b5e20;
+        display: flex;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    section {
+        padding: 40px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .servicos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .card h3 {
+        color: #2e7d32;
+    }
+
+    footer {
+        background-color: #1b5e20;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .btn {
+        display: inline-block;
+        background-color: #2e7d32;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 30px;
+        text-decoration: none;
+        margin-top: 20px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Hotel Dom Dog 🐶</h1>
+    <p>Aqui você tem a garantia que seu pet será amado ❤️</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+    <h2>🐾 Sobre o Hotel Dom Dog</h2>
+    <p>
+        Somos apaixonados por animais! No Hotel Dom Dog, seu pet fica livre para brincar,
+        receber carinho e atenção total, em um ambiente seguro e familiar.
+    </p>
+</section>
+
+<section id="servicos">
+    <h2>🏡 Nossos Serviços</h2>
+
+    <div class="servicos">
+        <div class="card">
+            <h3>🏡 Hotel Domiciliar</h3>
+            <p>Hospedagem confortável, com amor, cuidado e segurança para seu pet.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Creche Educativa</h3>
+            <p>Atividades educativas e socialização para o desenvolvimento do seu pet.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Creche Convencional</h3>
+            <p>Dia cheio de diversão, brincadeiras e companhia.</p>
+        </div>
+
+        <div class="card">
+            <h3>🦮 Adestramento</h3>
+            <p>Treinamento com respeito, paciência e reforço positivo.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contato">
+    <h2>📞 Entre em Contato</h2>
+    <p>
+        Quer saber mais ou agendar uma visita?  
+        Fale com a gente pelo Instagram!
+    </p>
+
+    <a class="btn" href="https://www.instagram.com/hotel.domdog/" target="_blank">
+        📲 Instagram @hotel.domdog
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Hotel Dom Dog • Amor, cuidado e respeito aos pets 🐾</p>
+</footer>
+
+</body>
+</html>
